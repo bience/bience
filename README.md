@@ -5,12 +5,9 @@
   description = "about me";
   username = "bience";
 
-  os = {
-    primary = "Void Linux x86_64";
-    secondary = "Gentoo";
-  };
+  os = "NixOS 27.05 (Axolotl) x86_64";
 
-  de = "niri";
+  de = "sway";
   shell = "zsh";
 
   about = {
